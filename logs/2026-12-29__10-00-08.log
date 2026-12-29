@@ -16,3 +16,7 @@ set_up_raet[BACKSPACE]ct_[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]
 [UP][UP][UP][UP][UP][UP][UP][UP][UP][UP][UP][UP][DOWN][DOWN][DOWN][DOWN][DOWN][DOWN][DOWN][DOWN][DOWN][DOWN][DOWN]
 [UP][UP][UP][UP][UP][UP][UP][UP][UP][UP][DOWN][DOWN][DOWN][DOWN][DOWN][DOWN][DOWN][DOWN][DOWN][DOWN]
 create_a_beatiful_civispeak_splash_screen.display_the_civispeak_logo_and_tagline.use_a_blue_and_white_background.add_smooth_loading_animation.navigate_to_the_welcome_screen.[UP][DOWN]
+[DOWN][DOWN][DOWN][DOWN][DOWN][UP][UP][UP][UP][UP][UP][UP][UP][UP][UP][UP][UP][UP][UP][UP][DOWN][DOWN][DOWN][DOWN][DOWN][DOWN][DOWN][DOWN][DOWN][DOWN][UP]
+[UP][UP][UP][UP][DOWN][DOWN][DOWN][DOWN][DOWN][UP]
+
+create_a_welcme[BACKSPACE][BACKSPACE]ome_screen_for_civispeak_add_a_short_app_for_introduction.include_login_and_sign_up_buttons.use_attractive_illustrations_and_icons.connect_both_buttons_to_their_screens[UP][DOWN]
