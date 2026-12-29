@@ -1,0 +1,7 @@
+
+
+[Window: Welcome - CIVI_SPEAK - Visual Studio Code - at 2026-12-29T09:55:11] [BACKSPACE]cd_[LCONTROL]v
+git_config_--global_user.m[BACKSPACE]name[RSHIFT]'[BACKSPACE]_[RSHIFT]'yukshaa2007[RSHIFT]'
+git_config_++[BACKSPACE][BACKSPACE]--global_user.email_[RSHIFT]'yukshaars[LSHIFT]2gmail.com[RSHIFT]'
+git_init
+git_remote_add_origin_
